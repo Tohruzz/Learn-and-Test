@@ -1,0 +1,32 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "Reyo",
+      "password": "123",
+      "email": "reyo@gmail.com",
+      "mobile": 6767
+    },
+    {
+      "id": "65bc",
+      "username": "AF05009987",
+      "password": "67",
+      "email": "reyorijinrojin@gmail.com",
+      "mobile": "90"
+    },
+    {
+      "id": "9bbf",
+      "username": "AF05009987",
+      "password": "456",
+      "email": "reyorijinrojin@gmail.com",
+      "mobile": "9087888"
+    },
+    {
+      "id": "1e9d",
+      "username": "Sakura",
+      "password": "67",
+      "email": "reyorijinrojin@gmail.com",
+      "mobile": "987878"
+    }
+  ]
+}

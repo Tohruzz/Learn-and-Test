@@ -1,0 +1,52 @@
+
+.landing-container {
+  min-height: calc(100vh - 70px);
+  width: 100%;
+  background-image: url('../assets/project.jpg');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 40px; 
+}
+
+
+.landing-content {
+  background: transparent;
+  padding: 50px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.landing-content h2 {
+  margin-bottom: 30px;
+  color: #f3f3f3;
+  font-size: 40px;
+  background-color: rgba(9, 87, 115,.3);
+  padding: 10px;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.button-group {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.button-group button {
+  padding: 12px 24px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background-color: #fbc02d;
+  color: #333;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.button-group button:hover {
+  background-color: #f9a825;
+}

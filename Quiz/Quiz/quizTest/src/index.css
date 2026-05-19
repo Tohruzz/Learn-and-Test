@@ -1,0 +1,196 @@
+
+body {
+  margin: 0;
+  font-family: 'Roboto', 'Arial', sans-serif;
+  background-color: "white";
+  color: #665500;
+  transition: all 0.3s ease;
+  overflow-x: hidden;
+}
+
+
+.navbar {
+  background: linear-gradient(90deg, #0b657e,#0b657e);
+  box-shadow: 0 4px 12px rgba(237, 237, 236, 0.4);
+  font-weight: 600;
+}
+
+.navbar-brand {
+  color: #f5f5f5 !important;
+  font-size: 1.6rem;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.navbar .nav-link {
+  color: #cecdc8 !important;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.navbar .nav-link:hover {
+  color: #780909 !important;
+  transform: scale(1.05);
+}
+
+
+.paper,
+.paperclass,
+.card {
+  background: rgba(208, 218, 221,.9) !important;
+  border-radius: 30px !important;
+  padding: 30px;
+  max-width: 700px;
+  margin: 30px auto;
+  box-shadow: 0 6px 20px rgba(255, 215, 0, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.paper:hover,
+.paperclass:hover,
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 30px rgba(208, 206, 194, 0.3);
+}
+
+
+h2,
+h3 {
+  text-align: center;
+  color:#0b657e ;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+
+button,
+.MuiButton-root,
+.btn {
+  background: linear-gradient(40deg, #0b657e
+, #1cadde
+);
+  color: #fafafa !important;
+  font-weight: 600;
+  border-radius: 50px;
+  padding: 10px 25px;
+  font-size: 15px;
+  border: none;
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+button:hover,
+.MuiButton-root:hover,
+.btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 15px rgba(169, 187, 193, 0.4);
+}
+
+
+input,
+select,
+.form-control,
+.MuiInputBase-input {
+  border: none;
+  border-bottom: 2px solid #ffffff;
+  border-radius: 0;
+  padding: 10px 8px;
+  font-size: 15px;
+  width: 100%;
+  margin-bottom: 16px;
+  background-color:  rgb(71, 145, 166)!important;
+  color: #ffffff !important;
+}
+
+input:focus,
+select:focus,
+.form-control:focus {
+  outline: none;
+  border-bottom: 2px solid #fbc02d;
+}
+
+label {
+  font-weight: 600;
+  color: #0b657e;
+  font-size: 14px;
+}
+
+
+.test-option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  border: 1px solid #0b657e;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  background-color: #ffffff;
+  transition: background-color 0.2s ease, border 0.2s ease;
+}
+
+.test-option:hover {
+  background-color: #b7def6;
+}
+
+.test-option input[type="radio"] {
+  margin: 0;
+  flex-shrink: 0;
+  width: 18px;
+  height: 18px;
+  accent-color: #0b657e;
+}
+
+.test-option span {
+  color: #0b657e;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+
+.test-option.selected {
+  background-color: #b5e2ef;
+  border-color: #0b657e;
+  font-weight: 600;
+}
+
+
+.MuiAlert-root {
+  border-radius: 10px;
+  font-weight: 500;
+}
+
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #fffde7;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #fafaf9;
+  border-radius: 8px;
+}
+
+
+.cardmyaccount{
+    background-color: white !important;
+}
+.MuiInputBase-input {
+  padding: 10px 6px 8px 6px !important;
+  color: #ffffff;
+}
+
+@media (max-width: 768px) {
+  .paper,
+  .paperclass,
+  .card {
+    max-width: 90%;
+    padding: 20px;
+  }
+
+  .test-option {
+    padding: 10px;
+  }
+}
